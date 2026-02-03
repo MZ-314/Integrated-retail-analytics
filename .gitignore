@@ -1,0 +1,11 @@
+# Videos
+*.mp4
+*.mov
+*.avi
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local reference files
+*githublink*.txt
